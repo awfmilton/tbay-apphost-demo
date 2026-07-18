@@ -1,0 +1,7 @@
+{
+  "name": "tbay-apphost-demo",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Minimal Node app to demo tbay.tk managed app-host (Stage A).",
+  "scripts": { "start": "node server.js" }
+}
